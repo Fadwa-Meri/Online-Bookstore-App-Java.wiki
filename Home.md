@@ -38,7 +38,7 @@ DevOps | Met en place la CI/CD, déploiement et automatisation
 <p>Interface administrateur pour ajouter, modifier, supprimer un livre</p>
 </li>
 </ul>
-<h3> Exigences non fonctionnelles</h3>
+<h2> Exigences non fonctionnelles</h2>
 <ul>
 <li>
 <p>Interface responsive et accessible (Bootstrap)</p>
