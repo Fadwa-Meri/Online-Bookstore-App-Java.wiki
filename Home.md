@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1> Wiki du Projet Logiciel – ISITD 2025 : Application de Librairie en Ligne</h1>
+<!--StartFragment--><html><head></head><body><h1> Wiki du Projet Génie Logiciel – ISITD 2025 : Application de Librairie en Ligne</h1>
 <h2> Description du projet</h2>
 <p>Ce projet est une adaptation de l’application <strong><a href="https://github.com/Kalpesh14m/Online-Bookstore-App-Java">Online Bookstore App - Java</a></strong> pour répondre aux exigences du module d’ingénierie logicielle à l’ISITD. Il s’agit d’une application Java full stack (Spring Boot + Thymeleaf + MySQL) qui permet aux utilisateurs de consulter, rechercher, acheter des livres et aux administrateurs de gérer le catalogue. L’objectif est d’appliquer des pratiques modernes de développement logiciel avec une gestion agile, une CI/CD, des tests automatisés et une gestion rigoureuse du code.</p>
 <hr>
