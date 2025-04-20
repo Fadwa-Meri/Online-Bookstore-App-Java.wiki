@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1> Wiki du Projet Génie Logiciel – ISITD 2025 : Application de Librairie en Ligne</h1>
+<!--StartFragment--><html><head></head><body><h1> Wiki du Projet Génie Logiciel : Application de Librairie en Ligne</h1>
 <h2> Description du projet</h2>
 <p>Ce projet consiste à développer une application web de librairie en ligne en utilisant le framework Spring Boot, le moteur de template Thymeleaf et une base de données MySQL. L'application permet aux utilisateurs de créer un compte, consulter un catalogue de livres, effectuer des recherches, gérer un panier d’achats et passer des commandes. Une interface d’administration permet aux gestionnaires d’ajouter, modifier ou supprimer des livres.</p>
 <p>Ce projet vise à :</p>
