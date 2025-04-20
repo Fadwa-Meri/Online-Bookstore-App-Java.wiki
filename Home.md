@@ -138,7 +138,7 @@ DevOps | Met en place la CI/CD, déploiement et automatisation
 <h2> Intégration Continue (CI/CD)</h2>
 <ul>
 <li>
-<p><strong>Outil principal</strong> : GitHub Actions</p>
+<p><strong>Outils utilisés</strong> : GitHub Actions et Jenkins</p>
 </li>
 <li>
 <p><strong>Étapes automatisées</strong> :</p>
@@ -156,7 +156,27 @@ DevOps | Met en place la CI/CD, déploiement et automatisation
 <p>Génération des artefacts</p>
 </li>
 <li>
-<p>Déploiement conditionnel (Heroku ou autre)</p>
+<p>Déploiement conditionnel (Heroku, Jenkins ou autre)</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Pipeline Jenkins</strong> : défini à l’aide d’un <code inline="">Jenkinsfile</code> versionné dans le dépôt GitHub. Ce pipeline permet d’automatiser toutes les étapes du build, des tests jusqu’au déploiement.</p>
+</li>
+<li>
+<p><strong>Fonctionnalités Jenkins activées</strong> :</p>
+<ul>
+<li>
+<p>Déclenchement automatique via Webhook Git</p>
+</li>
+<li>
+<p>Envoi de notification par email en cas d’échec</p>
+</li>
+<li>
+<p>Affichage des étapes dans Blue Ocean (UI Jenkins)</p>
+</li>
+<li>
+<p>Possibilité d’étendre le pipeline avec Docker ou Kubernetes (optionnel)</p>
 </li>
 </ul>
 </li>
@@ -170,6 +190,7 @@ DevOps | Met en place la CI/CD, déploiement et automatisation
 <p><strong>Améliorations possibles</strong> : ajout de Docker pour un déploiement standardisé</p>
 </li>
 </ul>
-<hr></body></html><!--EndFragment-->
+<hr>
+<p>&nbsp;</p></body></html><!--EndFragment-->
 </body>
 </html>
