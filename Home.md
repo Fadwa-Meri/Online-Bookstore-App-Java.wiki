@@ -2,7 +2,38 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1> Wiki du Projet Génie Logiciel – ISITD 2025 : Application de Librairie en Ligne</h1>
 <h2> Description du projet</h2>
-<p>Ce projet est une adaptation de l’application <strong><a href="https://github.com/Kalpesh14m/Online-Bookstore-App-Java">Online Bookstore App - Java</a></strong> pour répondre aux exigences du module d’ingénierie logicielle à l’ISITD. Il s’agit d’une application Java full stack (Spring Boot + Thymeleaf + MySQL) qui permet aux utilisateurs de consulter, rechercher, acheter des livres et aux administrateurs de gérer le catalogue. L’objectif est d’appliquer des pratiques modernes de développement logiciel avec une gestion agile, une CI/CD, des tests automatisés et une gestion rigoureuse du code.</p>
+<p>Ce projet consiste à développer une application web de librairie en ligne en utilisant le framework Spring Boot, le moteur de template Thymeleaf et une base de données MySQL. L'application permet aux utilisateurs de créer un compte, consulter un catalogue de livres, effectuer des recherches, gérer un panier d’achats et passer des commandes. Une interface d’administration permet aux gestionnaires d’ajouter, modifier ou supprimer des livres.</p>
+<p>Ce projet vise à :</p>
+<ul>
+<li>
+<p>Réaliser une mise en œuvre full stack complète d’un système logiciel</p>
+</li>
+<li>
+<p>Exploiter un projet open source existant comme base, avec personnalisation, restructuration et ajout de nouvelles fonctionnalités</p>
+</li>
+<li>
+<p>Élaborer un cahier des charges et modéliser les besoins fonctionnels et techniques</p>
+</li>
+<li>
+<p>Concevoir une architecture MVC modulaire et évolutive</p>
+</li>
+<li>
+<p>Gérer le projet en méthode agile (Scrum) avec des sprints, un backlog produit, et une planification collaborative</p>
+</li>
+<li>
+<p>Utiliser Maven pour la gestion des dépendances, le build et les tests</p>
+</li>
+<li>
+<p>Implémenter des tests automatisés avec JUnit et des rapports de couverture (Jacoco)</p>
+</li>
+<li>
+<p>Mettre en place un pipeline d’intégration continue avec GitHub Actions</p>
+</li>
+<li>
+<p>Simuler des environnements de développement, test et production</p>
+</li>
+</ul>
+<p>L’objectif pédagogique est de mettre en pratique l’ensemble du cycle de vie d’un logiciel — de la conception initiale au déploiement continu — dans des conditions proches d’un projet professionnel.</p>
 <hr>
 <h2> Acteurs et rôles</h2>
 
